@@ -1,0 +1,182 @@
+[
+    {
+        "id": "retro-runner",
+        "name": "Retro Runner",
+        "description": "Klassischer Sneaker im 90s-Look mit gedämpfter Sohle.",
+        "price": 89.9,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+        "stock": 12
+    },
+    {
+        "id": "urban-stride",
+        "name": "Urban Stride",
+        "description": "Moderner Laufschuh für den Alltag mit optimaler Passform.",
+        "price": 99.99,
+        "category": "Laufschuhe",
+        "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=80",
+        "stock": 25
+    },
+    {
+        "id": "classic-leather",
+        "name": "Classic Leather",
+        "description": "Eleganter Lederschuh für Geschäftsgelegenheiten.",
+        "price": 129.99,
+        "category": "Businessschuhe",
+        "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=80",
+        "stock": 8
+    },
+    {
+        "id": "trail-blazer",
+        "name": "Trail Blazer",
+        "description": "Robuster Wanderschuh mit Allwetter-Grip.",
+        "price": 119.99,
+        "category": "Wanderschuhe",
+        "image": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=900&q=80",
+        "stock": 15
+    },
+    {
+        "id": "sport-elite",
+        "name": "Sport Elite",
+        "description": "Professioneller Sportschuh mit Flex-Dämpfung.",
+        "price": 109.99,
+        "category": "Sportschuhe",
+        "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=80",
+        "stock": 32
+    },
+    {
+        "id": "casual-comfort",
+        "name": "Casual Comfort",
+        "description": "Bequeme Freizeitschuhe für den täglichen Gebrauch.",
+        "price": 79.99,
+        "category": "Freizeitschuhe",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=80",
+        "stock": 45
+    },
+    {
+        "id": "neon-glow",
+        "name": "Neon Glow",
+        "description": "Leuchtende Sneaker mit reflektierenden Elementen.",
+        "price": 94.99,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?auto=format&fit=crop&w=900&q=80",
+        "stock": 18
+    },
+    {
+        "id": "premium-flex",
+        "name": "Premium Flex",
+        "description": "High-Tech Schuh mit flexibler Carbon-Sohle.",
+        "price": 149.99,
+        "category": "Laufschuhe",
+        "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?auto=format&fit=crop&w=900&q=80",
+        "stock": 0
+    },
+    {
+        "id": "street-style",
+        "name": "Street Style",
+        "description": "Trendiger Urban-Look mit modernem Design.",
+        "price": 84.99,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=900&q=80",
+        "stock": 22
+    },
+    {
+        "id": "aqua-splash",
+        "name": "Aqua Splash",
+        "description": "Wasserdichter Schuh für Wassersportaktivitäten.",
+        "price": 99.99,
+        "category": "Wassersportschuhe",
+        "image": "https://images.unsplash.com/photo-1511556820780-d912e42b4980?auto=format&fit=crop&w=900&q=80",
+        "stock": 14
+    },
+    {
+        "id": "vintage-vibes",
+        "name": "Vintage Vibes",
+        "description": "Nostalgischer Schuh im Vintage-Stil.",
+        "price": 89.99,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=900&q=80",
+        "stock": 0
+    },
+    {
+        "id": "boost-energy",
+        "name": "Boost Energy",
+        "description": "Energiegeladener Schuh mit Boost-Technologie.",
+        "price": 139.99,
+        "category": "Laufschuhe",
+        "image": "https://images.unsplash.com/photo-1604085567906-acd7a7f4e2f4?auto=format&fit=crop&w=900&q=80",
+        "stock": 11
+    },
+    {
+        "id": "forest-trek",
+        "name": "Forest Trek",
+        "description": "Geländegängiger Schuh für Bergtouren und Wanderungen.",
+        "price": 124.99,
+        "category": "Wanderschuhe",
+        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80",
+        "stock": 9
+    },
+    {
+        "id": "minimalist-zero",
+        "name": "Minimalist Zero",
+        "description": "Minimalistische Laufschuhe mit direktem Bodenkontakt.",
+        "price": 104.99,
+        "category": "Laufschuhe",
+        "image": "https://images.unsplash.com/photo-1543508282-0a5fcb1d2d78?auto=format&fit=crop&w=900&q=80",
+        "stock": 7
+    },
+    {
+        "id": "bold-statement",
+        "name": "Bold Statement",
+        "description": "Statement-Sneaker mit auffälligem Design und kräftigen Farben.",
+        "price": 94.99,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=900&q=80",
+        "stock": 28
+    },
+    {
+        "id": "cloud-nine",
+        "name": "Cloud Nine",
+        "description": "Ultra-komfortabler Schuh mit Cloud-Dämpfung.",
+        "price": 114.99,
+        "category": "Freizeitschuhe",
+        "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80",
+        "stock": 33
+    },
+    {
+        "id": "techno-runner",
+        "name": "Techno Runner",
+        "description": "Futuristischer Laufschuh mit Smart-Technologie.",
+        "price": 159.99,
+        "category": "Laufschuhe",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=80",
+        "stock": 6
+    },
+    {
+        "id": "pure-white",
+        "name": "Pure White",
+        "description": "Klassischer weißer Sneaker für jede Gelegenheit.",
+        "price": 74.99,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=900&q=80",
+        "stock": 50
+    },
+    {
+        "id": "sunset-orange",
+        "name": "Sunset Orange",
+        "description": "Farbenfroher Schuh im warmen Orange-Ton.",
+        "price": 84.99,
+        "category": "Sneaker",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=80",
+        "stock": 21
+    },
+    {
+        "id": "midnight-black",
+        "name": "Midnight Black",
+        "description": "Eleganter schwarzer Schuh für formale Anlässe.",
+        "price": 119.99,
+        "category": "Businessschuhe",
+        "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80",
+        "stock": 13
+    }
+]
