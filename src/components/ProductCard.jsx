@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import Label from "./Label";
 
 export default function ProductCard({ product }) {
   const inStock = product.stock > 0;
@@ -10,6 +11,10 @@ export default function ProductCard({ product }) {
         <div className="absolute top-2 right-0 bg-yellow-200 text-yellow-800 px-2 py-1 rounded mb-2 text-sm font-semibold motion-safe:animate-bounce">
           Only {product.stock} left in stock!
         </div>
+      ) : !inStock ? (
+        <div className="absolute top-2 right-0 bg-red-200 text-red-800 px-2 py-1 rounded mb-2 text-sm font-semibold">
+          Out of Stock
+        </div>
       ) : null}
 
       <img
@@ -17,20 +22,24 @@ export default function ProductCard({ product }) {
         src={product.image}
         alt={product.name}
       />
-      <div className="p-4">
+      <div className="flex flex-col gap-4 p-4">
+        <Label text={product.category} />
         <h2 className="text-lg font-bold">{product.name}</h2>
         <p className="text-xl font-bold">${product.price.toFixed(2)}</p>
         {inStock ? (
           <Link
             to={`/products/${product.id}`}
-            className="bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600 transition-colors duration-300"
+            className="text-center bg-blue-500 text-white py-2 px-4 rounded hover:bg-blue-600 transition-colors duration-300"
           >
             View Details
           </Link>
         ) : (
-          <button className="bg-gray-500 text-white py-2 px-4 rounded" disabled>
+          <Link
+            to={`/products/${product.id}`}
+            className="text-center bg-gray-500 text-white py-2 px-4 rounded" disabled
+          >
             Out of Stock
-          </button>
+          </Link>
         )}
       </div>
     </div>
