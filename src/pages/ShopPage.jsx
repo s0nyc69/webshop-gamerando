@@ -1,25 +1,24 @@
-import Navbar from '../components/Navbar';
 import products from '../data/products.json';
+
+import Navbar from '../components/Navbar';
+import Footer from '../components/Footer';
+import ProductCard from '../components/ProductCard';
 
 export default function ShopPage() {
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
       <Navbar />
       <section id="shop">
-        <div className="content">
+        <div className="p-8 flex-1">
           <h1>Shop Our Products</h1>
-          <div className="product-grid">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
             {products.map((product) => (
-              <div key={product.id} className="product-card">
-                <img src={product.image} alt={product.name} />
-                <h2>{product.name}</h2>
-                <p>${product.price}</p>
-                <button className="btn">Add to Cart</button>
-              </div>
+              <ProductCard key={product.id} product={product} />
             ))}
           </div>
         </div>
       </section>
-    </>
+      <Footer />
+    </div>
   );
 }

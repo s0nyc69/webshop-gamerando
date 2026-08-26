@@ -1,8 +1,9 @@
 import NavBar from "../components/Navbar";
+import Footer from "../components/Footer";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
       <NavBar />
       <section id="home">
         <div className="content">
@@ -34,6 +35,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-    </>
+      <Footer />
+    </div>
   );
 }

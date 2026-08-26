@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Sneakerando logo</title>
+  <desc id="logoDesc">A modern streetwear sneaker brand logo with a stylized sneaker icon and tightly stacked wordmark.</desc>
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(18 20)">
+    <rect x="0" y="0" width="72" height="72" rx="18" fill="url(#brandGradient)"/>
+    <path d="M14 46c7-12 16-18 28-18h7c8 0 15 3 21 8l5 5c4 3 9 4 14 4h8v8H16.5c-2.4 0-4.5-2.1-4.5-4.8 0-1.1.2-2.2.5-3.2Z" fill="#ffffff"/>
+    <path d="M27 50h34c7 0 13 6 13 13H12c0-7 6-13 15-13Z" fill="#111827" opacity="0.92"/>
+    <path d="M34 31c8 4 14 9 18 16" stroke="#111827" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M48 23l8 14-10 2 7 10-13-2 6-11-12-4 14-9Z" fill="#ffedd5" opacity="0.85"/>
+  </g>
+
+  <g transform="translate(112 18)">
+    <text x="0" y="37" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="900" letter-spacing="1.8" fill="#111827">SNEAKER</text>
+    <text x="0" y="71" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="900" letter-spacing="1.8" fill="#f97316">ANDO</text>
+  </g>
+</svg>
