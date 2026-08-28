@@ -17,7 +17,6 @@ export default function ProductPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-      <NavBar />
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 p-8 gap-8">
         <img
           className="col-span-1 md:col-span-2 w-full max-h-[70vh] object-cover"
@@ -49,7 +48,6 @@ export default function ProductPage() {
           )}
         </div>
       </div>
-      <Footer />
     </div>
   );
 }

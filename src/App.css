@@ -1,3 +1,7 @@
+.pointer {
+    cursor: pointer;
+}
+
 .swiper {
   width: 100%;
   height: 100%;
@@ -18,16 +22,14 @@
     transform: translateY(-50%);
     right: 0;
   }
-
-  & .swiper-button-prev:not(.swiper-button-disabled),
-  .swiper-button-next:not(.swiper-button-disabled) {
-    color: oklch(20.8% 0.042 265.755);
-    &:hover {
-      color: oklch(75% 0.183 55.934);
-    }
+}
+.swiper-button-prev:not(.swiper-button-disabled),
+.swiper-button-next:not(.swiper-button-disabled) {
+  color: oklch(20.8% 0.042 265.755);
+  &:hover {
+    color: oklch(75% 0.183 55.934);
   }
 }
-
 .swiper-slide {
   position: relative;
   min-height: 50vh;

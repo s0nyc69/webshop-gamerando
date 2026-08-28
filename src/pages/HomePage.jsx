@@ -1,12 +1,9 @@
-import NavBar from "../components/Navbar";
-import Footer from "../components/Footer";
 import Highlights from "../components/Highlights";
 import { Link } from "react-router-dom";
 
 export default function HomePage() {
   return (
     <div className="flex flex-col min-h-screen">
-      <NavBar />
       <div className="flex flex-col gap-8 flex-1">
         <section className="mt-8" id="home">
           <div className="flex flex-col justify-center min-h-[50vh] items-center gap-4 text-center p-8">
@@ -31,10 +28,18 @@ export default function HomePage() {
           <div className="bg-orange-400 p-8 text-center min-h-[50vh] flex flex-col justify-center items-center text-white">
             <h2 className="text-2xl font-bold mb-4">Why Choose Us?</h2>
             <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-left">
-              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">Wide range of products</li>
-              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">Competitive prices</li>
-              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">Fast shipping</li>
-              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">Excellent customer service</li>
+              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">
+                Wide range of products
+              </li>
+              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">
+                Competitive prices
+              </li>
+              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">
+                Fast shipping
+              </li>
+              <li className="bg-blue-500 text-white border border-orange-500 rounded-xl p-4 min-h-[100px] flex items-center justify-center">
+                Excellent customer service
+              </li>
             </ul>
           </div>
         </section>
@@ -71,7 +76,6 @@ export default function HomePage() {
           </div>
         </section>
       </div>
-      <Footer />
     </div>
   );
 }

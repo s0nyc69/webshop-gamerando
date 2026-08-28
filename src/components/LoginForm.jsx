@@ -44,6 +44,7 @@ export default function LoginForm(loggedIn, setLoggedIn) {
         }
       }
     });
+    
     if (errorMessage) {
       setPassword("");
       return;
