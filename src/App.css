@@ -1,0 +1,66 @@
+.swiper {
+  width: 100%;
+  height: 100%;
+
+  & .swiper-button-prev,
+  .swiper-button-next {
+    position: absolute;
+    top: 50%;
+    padding: 2rem;
+    z-index: 10;
+  }
+  & .swiper-button-prev {
+    rotate: 180deg;
+    transform: translateY(50%);
+  }
+
+  & .swiper-button-next {
+    transform: translateY(-50%);
+    right: 0;
+  }
+
+  & .swiper-button-prev:not(.swiper-button-disabled),
+  .swiper-button-next:not(.swiper-button-disabled) {
+    color: oklch(20.8% 0.042 265.755);
+    &:hover {
+      color: oklch(75% 0.183 55.934);
+    }
+  }
+}
+
+.swiper-slide {
+  position: relative;
+  min-height: 50vh;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  color: #ffedd5;
+
+  &:hover {
+    color: oklch(75% 0.183 55.934);
+  }
+
+  & a {
+    text-align: center;
+
+    background: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    & h2 {
+      font-size: 3rem;
+    }
+
+    & p {
+      font-size: 2rem;
+    }
+  }
+}
+
+.swiper-slide img {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}

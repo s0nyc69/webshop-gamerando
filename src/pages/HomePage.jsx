@@ -1,5 +1,6 @@
 import NavBar from "../components/Navbar";
 import Footer from "../components/Footer";
+import Highlights from "../components/Highlights";
 import { Link } from "react-router-dom";
 
 export default function HomePage() {
@@ -20,6 +21,10 @@ export default function HomePage() {
               Shop Now
             </Link>
           </div>
+        </section>
+
+        <section id="highlights">
+          <Highlights />
         </section>
 
         <section id="features">
