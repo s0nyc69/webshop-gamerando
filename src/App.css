@@ -26,6 +26,7 @@
 .swiper-button-prev:not(.swiper-button-disabled),
 .swiper-button-next:not(.swiper-button-disabled) {
   color: oklch(20.8% 0.042 265.755);
+  background-color: #ffedd5;
   &:hover {
     color: oklch(75% 0.183 55.934);
   }
