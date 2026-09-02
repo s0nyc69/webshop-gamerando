@@ -1,14 +1,20 @@
-import Highlights from "../components/Highlights";
 import { Link } from "react-router-dom";
+import { useContext } from "react";
+import UserContext from "../contexts/UserContext.jsx";
+import Highlights from "../components/Highlights";
+
 
 export default function HomePage() {
+  const { user } = useContext(UserContext);
+
   return (
       <div className="flex flex-col min-h-screen">
         <div className="flex flex-col gap-8 flex-1">
           <section className="mt-8" id="home">
             <div className="flex flex-col justify-center min-h-[50vh] items-center gap-4 text-center p-8">
               <h1 className="text-4xl font-bold mb-4">
-                Welcome to Sneakerando
+                { user ? `Welcome back, ${user}!` : "Welcome to Sneakerando" }
+
               </h1>
               <p className="text-lg mb-6">
                 Your one-stop shop for all sneaker collections!

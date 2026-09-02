@@ -38,23 +38,22 @@
   flex-direction: column;
   justify-content: end;
   align-items: center;
-  color: #ffedd5;
-
-  &:hover {
-    color: oklch(75% 0.183 55.934);
-  }
-
+  
+  
   & a {
     text-align: center;
-
+    color: #ffedd5;
     background: rgba(0, 0, 0, 0.8);
     width: 100%;
     & h2 {
       font-size: 3rem;
     }
-
+    
     & p {
       font-size: 2rem;
+    }
+    &:hover {
+      color: oklch(75% 0.183 55.934);
     }
   }
 }
